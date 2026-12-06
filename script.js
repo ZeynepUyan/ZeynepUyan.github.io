@@ -1,8 +1,25 @@
+// Falling Pixel Cherry Blossom Petals
+const petalLayer = document.getElementById("petalLayer");
+if (petalLayer) {
+  const petalCount = 18;
+  for (let i = 0; i < petalCount; i++) {
+    const petal = document.createElement("span");
+    petal.className = "petal";
+    petal.style.left = `${Math.random() * 100}%`;
+    petal.style.animationDuration = `${8 + Math.random() * 8}s`;
+    petal.style.animationDelay = `${Math.random() * 8}s`;
+    const size = 7 + Math.floor(Math.random() * 5);
+    petal.style.width = `${size}px`;
+    petal.style.height = `${size}px`;
+    petalLayer.appendChild(petal);
+  }
+}
+
 // Typing animation for hero role
 const roles = [
-  "Full Stack & Mobile Software Developer",
-  "React · React Native · TypeScript · Node.js",
-  "Technical Workshop Organizer & Hackathon Builder"
+  "Full Stack & Mobile Developer",
+  "React · React Native · TypeScript",
+  "Workshop Host & Hackathon Builder"
 ];
 
 const typedEl = document.getElementById("typedRole");
@@ -52,7 +69,7 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.1 }
 );
 revealEls.forEach((el) => observer.observe(el));
 
@@ -83,7 +100,7 @@ if (copyBtn) {
     try {
       await navigator.clipboard.writeText("zeynep19uyan@gmail.com");
       const original = copyBtn.textContent;
-      copyBtn.textContent = "Copied to clipboard ✓";
+      copyBtn.textContent = "Copied! 🌸";
       setTimeout(() => {
         copyBtn.textContent = original;
       }, 2000);

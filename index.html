@@ -3,31 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zeynep Uyan — Full Stack & Mobile Software Developer</title>
-  <meta name="description" content="Portfolio of Zeynep Uyan — Full Stack & Mobile Software Developer specializing in React, React Native, TypeScript, and Node.js. Based in Warsaw, Poland." />
+  <title>Zeynep Uyan 🌸 Full Stack & Mobile Developer</title>
+  <meta name="description" content="Cute Pink Minecraft Cherry Blossom themed developer portfolio of Zeynep Uyan — Full Stack & Mobile Software Developer." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-orb orb-1" aria-hidden="true"></div>
-  <div class="bg-orb orb-2" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
+  <!-- Falling Pixel Cherry Blossom Petals -->
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
 
-  <!-- Navigation -->
+  <!-- Pixel Clouds Background -->
+  <div class="pixel-clouds" aria-hidden="true">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+
+  <!-- Minecraft HUD Navbar -->
   <header class="navbar" id="top">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span>Zeynep<span class="accent">.dev</span></span>
+        <span class="pixel-blossom" aria-hidden="true"></span>
+        <span>ZEYNEP<span class="accent">.MC</span></span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact" class="nav-cta">Let's Talk</a>
+        <a href="#about">Spawn</a>
+        <a href="#experience">Quests</a>
+        <a href="#projects">Worlds</a>
+        <a href="#skills">Inventory</a>
+        <a href="#contact" class="mc-btn mc-btn-pink nav-cta">Whisper Me</a>
       </nav>
       <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
         <span></span><span></span><span></span>
@@ -36,94 +42,132 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Hero / Spawn Section -->
     <section class="hero container" id="about">
       <div class="hero-content reveal">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          <span>Warsaw, Poland · Open to impactful collaborations</span>
+        <div class="biome-pill">
+          <span class="pixel-heart-dot"></span>
+          <span>CHERRY GROVE BIOME · WARSAW, POLAND</span>
         </div>
         <h1>
-          Hi, I'm <span class="gradient-text">Zeynep Uyan</span>
+          Hi, I'm <span class="pink-highlight">Zeynep Uyan</span>
         </h1>
         <p class="typing-line">
           <span class="prompt">&gt;</span>
-          <span id="typedRole">Full Stack &amp; Mobile Software Developer</span><span class="cursor">|</span>
+          <span id="typedRole">Full Stack &amp; Mobile Developer</span><span class="cursor">_</span>
         </p>
         <p class="hero-desc">
-          Solution-focused software developer building scalable web and cross-platform mobile applications with
-          <strong>React</strong>, <strong>React Native</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong> — while leading hands-on tech workshops and exploring <strong>Java</strong>, <strong>Python</strong>, <strong>Big Data</strong>, and <strong>Cloud</strong>.
+          Crafting scalable web &amp; cross-platform mobile apps with
+          <strong>React</strong>, <strong>React Native</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong> — leading hands-on tech workshops and exploring <strong>Java</strong>, <strong>Python</strong>, <strong>Big Data</strong> &amp; <strong>Cloud</strong>.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore Projects</a>
-          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          <a href="#projects" class="mc-btn mc-btn-pink">Explore Worlds</a>
+          <a href="#contact" class="mc-btn mc-btn-cream">Send Whisper</a>
         </div>
         <div class="hero-socials">
-          <a href="https://github.com/ZeynepUyan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            <span>GitHub</span>
-          </a>
-          <a href="https://linkedin.com/in/zeynepuyan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17.34V10.17H5.96V17.34H8.34M7.15 9.19C7.98 9.19 8.5 8.64 8.5 7.95C8.48 7.24 7.98 6.71 7.17 6.71C6.36 6.71 5.83 7.24 5.83 7.95C5.83 8.64 6.34 9.19 7.13 9.19H7.15M18.04 17.34V13.23C18.04 11.03 16.87 10 15.3 10C14.03 10 13.46 10.7 13.15 11.19V10.17H10.77C10.8 10.84 10.77 17.34 10.77 17.34H13.15V13.33C13.15 13.11 13.17 12.9 13.23 12.74C13.4 12.31 13.8 11.86 14.47 11.86C15.34 11.86 15.69 12.52 15.69 13.49V17.34H18.04Z"/></svg>
-            <span>LinkedIn</span>
-          </a>
-          <a href="mailto:zeynep19uyan@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-            <span>Email</span>
-          </a>
+          <a href="https://github.com/ZeynepUyan" target="_blank" rel="noopener noreferrer" class="social-slot">GitHub ↗</a>
+          <a href="https://linkedin.com/in/zeynepuyan" target="_blank" rel="noopener noreferrer" class="social-slot">LinkedIn ↗</a>
+          <a href="mailto:zeynep19uyan@gmail.com" class="social-slot">Email ↗</a>
         </div>
       </div>
 
+      <!-- Minecraft Player Profile Card -->
       <div class="hero-card reveal">
-        <div class="code-window">
-          <div class="window-bar">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="window-title">zeynep.profile.ts</span>
+        <div class="mc-panel player-card">
+          <div class="panel-header">
+            <span class="pixel-tag">PLAYER PROFILE</span>
+            <span class="lvl-badge">LVL 26</span>
           </div>
-          <pre class="code-body"><code><span class="kw">const</span> <span class="var">developer</span> = {
-  <span class="prop">name</span>: <span class="str">"Zeynep Uyan"</span>,
-  <span class="prop">role</span>: <span class="str">"Full Stack &amp; Mobile Developer"</span>,
-  <span class="prop">company</span>: <span class="str">"Udemig Company"</span>,
-  <span class="prop">location</span>: <span class="str">"Warsaw, Poland"</span>,
-  <span class="prop">coreStack</span>: [
-    <span class="str">"TypeScript"</span>, <span class="str">"React"</span>,
-    <span class="str">"React Native"</span>, <span class="str">"Node.js"</span>
-  ],
-  <span class="prop">exploring</span>: [<span class="str">"Java"</span>, <span class="str">"Python"</span>, <span class="str">"Cloud"</span>, <span class="str">"Big Data"</span>],
-  <span class="prop">community</span>: <span class="str">"Tech Workshop Organizer"</span>,
-  <span class="prop">languages</span>: [<span class="str">"Turkish (Native)"</span>, <span class="str">"English (B2)"</span>]
-};</code></pre>
+
+          <div class="player-top">
+            <!-- Cute Pixel Pink Axolotl SVG -->
+            <div class="avatar-frame" aria-label="Cute Pixel Pink Axolotl">
+              <svg viewBox="0 0 16 16" width="84" height="84" shape-rendering="crispEdges">
+                <!-- Gills -->
+                <rect x="1" y="4" width="2" height="2" fill="#e84a91"/>
+                <rect x="2" y="6" width="1" height="2" fill="#ff6ba9"/>
+                <rect x="1" y="8" width="2" height="2" fill="#e84a91"/>
+                <rect x="13" y="4" width="2" height="2" fill="#e84a91"/>
+                <rect x="13" y="6" width="1" height="2" fill="#ff6ba9"/>
+                <rect x="13" y="8" width="2" height="2" fill="#e84a91"/>
+                <!-- Head -->
+                <rect x="3" y="3" width="10" height="9" fill="#ffb8d9"/>
+                <rect x="4" y="2" width="8" height="1" fill="#ffcce4"/>
+                <rect x="4" y="12" width="8" height="1" fill="#f79bc4"/>
+                <!-- Blush -->
+                <rect x="4" y="8" width="2" height="1" fill="#ff6ba9"/>
+                <rect x="10" y="8" width="2" height="1" fill="#ff6ba9"/>
+                <!-- Eyes -->
+                <rect x="5" y="6" width="2" height="2" fill="#3a1628"/>
+                <rect x="5" y="6" width="1" height="1" fill="#ffffff"/>
+                <rect x="9" y="6" width="2" height="2" fill="#3a1628"/>
+                <rect x="9" y="6" width="1" height="1" fill="#ffffff"/>
+                <!-- Cute smile -->
+                <rect x="7" y="9" width="2" height="1" fill="#7c3252"/>
+                <!-- Cherry blossom on head -->
+                <rect x="6" y="1" width="1" height="1" fill="#ff6ba9"/>
+                <rect x="7" y="0" width="2" height="1" fill="#ff8ec0"/>
+                <rect x="9" y="1" width="1" height="1" fill="#ff6ba9"/>
+                <rect x="7" y="1" width="2" height="1" fill="#ffe066"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="player-name">ZeynepUyan</h3>
+              <p class="player-sub">Full Stack &amp; Mobile Dev</p>
+              <div class="hearts-row" aria-label="Full Health">
+                <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="xp-wrap">
+            <div class="xp-label">
+              <span>XP BAR · CRAFTING APPS</span>
+              <span>99%</span>
+            </div>
+            <div class="xp-bar">
+              <div class="xp-fill"></div>
+            </div>
+          </div>
+
+          <div class="mc-stats">
+            <div class="stat-row"><span>Guild</span><strong>Udemig Company</strong></div>
+            <div class="stat-row"><span>Biome</span><strong>Warsaw, Poland</strong></div>
+            <div class="stat-row"><span>Main Gear</span><strong>React · RN · TS · Node</strong></div>
+            <div class="stat-row"><span>Languages</span><strong>TR (Native) · EN (B2)</strong></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Impact Metrics -->
+    <!-- Cute Pixel Stat Blocks -->
     <section class="metrics container reveal">
-      <div class="metric-card">
+      <div class="mc-panel metric-card">
+        <span class="metric-emoji">⛏️</span>
         <span class="metric-value">2+ Years</span>
-        <span class="metric-label">Full Stack &amp; Mobile Engineering</span>
+        <span class="metric-label">Full Stack &amp; Mobile Crafting</span>
       </div>
-      <div class="metric-card">
+      <div class="mc-panel metric-card">
+        <span class="metric-emoji">🌸</span>
         <span class="metric-value">Web &amp; Mobile</span>
         <span class="metric-label">React, React Native &amp; Node.js</span>
       </div>
-      <div class="metric-card">
+      <div class="mc-panel metric-card">
+        <span class="metric-emoji">⭐</span>
         <span class="metric-value">Community</span>
-        <span class="metric-label">Workshop Facilitator &amp; UNESCO Hackathon '26</span>
+        <span class="metric-label">Workshop Host &amp; UNESCO Hackathon '26</span>
       </div>
     </section>
 
-    <!-- Experience & Leadership -->
+    <!-- Quests / Experience & Advancements -->
     <section class="section container" id="experience">
       <div class="section-header reveal">
-        <span class="section-tag">Career &amp; Community</span>
+        <span class="pixel-tag">QUEST LOG</span>
         <h2>Experience &amp; Leadership</h2>
       </div>
 
       <div class="timeline">
-        <article class="timeline-card reveal">
+        <article class="mc-panel timeline-card reveal">
           <div class="timeline-top">
             <div>
               <h3>Full Stack Developer</h3>
@@ -132,13 +176,13 @@
             <span class="date-badge">01/2024 – Present</span>
           </div>
           <ul>
-            <li>Built scalable, user-friendly web interfaces using <strong>React</strong>, <strong>TypeScript</strong>, <strong>HTML5</strong>, and <strong>CSS3</strong>.</li>
-            <li>Engineered responsive cross-platform mobile experiences with <strong>React Native</strong>.</li>
-            <li>Designed and implemented <strong>Node.js</strong> backend services, maintained clean Git/GitHub CI workflows, and led testing &amp; constructive code reviews in Agile teams.</li>
+            <li>Crafted scalable, user-friendly web interfaces using <strong>React</strong>, <strong>TypeScript</strong>, <strong>HTML5</strong>, and <strong>CSS3</strong>.</li>
+            <li>Built responsive cross-platform mobile experiences with <strong>React Native</strong>.</li>
+            <li>Engineered <strong>Node.js</strong> backend services, maintained clean Git/GitHub CI workflows, and led testing &amp; code reviews in Agile sprints.</li>
           </ul>
         </article>
 
-        <article class="timeline-card reveal">
+        <article class="mc-panel timeline-card reveal">
           <div class="timeline-top">
             <div>
               <h3>Technical Workshop Organizer &amp; Facilitator</h3>
@@ -147,156 +191,178 @@
             <span class="date-badge">2025 – Present</span>
           </div>
           <ul>
-            <li>Plan, organize, and facilitate hands-on technical workshops on modern software development, web technologies, and practical coding workflows.</li>
-            <li>Create structured learning materials, lead live coding demonstrations, and mentor peers through real-time troubleshooting.</li>
+            <li>Plan, organize, and host hands-on technical workshops on modern software development, web technologies, and practical coding workflows.</li>
+            <li>Design learning materials, run live coding demos, and mentor peers through real-time troubleshooting.</li>
           </ul>
         </article>
       </div>
 
-      <div class="achievements-row reveal">
-        <div class="achievement-pill">
-          <span class="ach-icon">🏆</span>
+      <!-- Minecraft Advancement Toasts -->
+      <div class="advancements-row reveal">
+        <div class="advancement-toast">
+          <div class="adv-icon">🏆</div>
           <div>
+            <span class="adv-title">Advancement Made!</span>
             <strong>UNESCO Youth Hackathon 2026</strong>
-            <span>Certificate of Participation · "Play Your Part: Youth Designing the Future of Media &amp; Information Literacy"</span>
+            <p>Certificate of Participation · "Play Your Part: Youth Designing the Future of Media &amp; Information Literacy"</p>
           </div>
         </div>
-        <div class="achievement-pill">
-          <span class="ach-icon">✨</span>
+        <div class="advancement-toast">
+          <div class="adv-icon">🌸</div>
           <div>
+            <span class="adv-title">Advancement Made!</span>
             <strong>Perspektywy Women in Tech Summit (2026)</strong>
-            <span>Active participant in Europe's premier women in tech &amp; engineering summit</span>
+            <p>Active participant in Europe's premier women in tech &amp; engineering summit</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Projects -->
+    <!-- Featured Projects / Worlds -->
     <section class="section container" id="projects">
       <div class="section-header reveal">
-        <span class="section-tag">Selected Work</span>
+        <span class="pixel-tag">SAVED WORLDS</span>
         <h2>Featured Projects</h2>
         <div class="filter-bar" role="tablist" aria-label="Project categories">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="web">Web &amp; Full Stack</button>
-          <button class="filter-btn" data-filter="backend">Backend &amp; Systems</button>
+          <button class="mc-btn mc-btn-small filter-btn active" data-filter="all">All Worlds</button>
+          <button class="mc-btn mc-btn-small filter-btn" data-filter="web">Web &amp; Full Stack</button>
+          <button class="mc-btn mc-btn-small filter-btn" data-filter="backend">Backend &amp; Systems</button>
         </div>
       </div>
 
       <div class="projects-grid">
-        <article class="project-card reveal" data-category="web">
+        <article class="mc-panel project-card reveal" data-category="web">
           <div class="project-top">
-            <span class="project-badge">Web App</span>
-            <a href="https://github.com/ZeynepUyan/Warsava_Vibe_Finder" target="_blank" rel="noopener noreferrer" class="ext-link">GitHub ↗</a>
+            <span class="world-badge">🌸 Web World</span>
+            <a href="https://github.com/ZeynepUyan/Warsava_Vibe_Finder" target="_blank" rel="noopener noreferrer" class="ext-link">Open Repo ↗</a>
           </div>
           <h3>Warsava Vibe Finder</h3>
           <p>
-            Interactive mood-based discovery app for Warsaw that recommends tailored places for drinks, food, and hangouts based on whether you're feeling Cozy, Main Character, Quiet, or Spontaneous.
+            Interactive mood-based discovery app for Warsaw recommending Cozy, Main Character, Quiet, or Spontaneous spots for drinks, food, and hangouts.
           </p>
           <div class="tag-row">
             <span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>UI/UX</span>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="web">
+        <article class="mc-panel project-card reveal" data-category="web">
           <div class="project-top">
-            <span class="project-badge">Full Stack</span>
-            <a href="https://github.com/ZeynepUyan/Chollo.edu" target="_blank" rel="noopener noreferrer" class="ext-link">GitHub ↗</a>
+            <span class="world-badge">🎀 Full Stack</span>
+            <a href="https://github.com/ZeynepUyan/Chollo.edu" target="_blank" rel="noopener noreferrer" class="ext-link">Open Repo ↗</a>
           </div>
           <h3>Chollo.edu</h3>
           <p>
-            Peer-to-peer academic file-sharing platform designed to make organizing, discovering, and exchanging study resources fast and intuitive.
+            Peer-to-peer academic file-sharing platform built for effortless note discovery, resource organization, and collaboration.
           </p>
           <div class="tag-row">
             <span>Full Stack</span><span>Web Platform</span><span>File Sharing</span>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="backend">
+        <article class="mc-panel project-card reveal" data-category="backend">
           <div class="project-top">
-            <span class="project-badge">Backend</span>
-            <a href="https://github.com/ZeynepUyan/exercise-16-spring-boot" target="_blank" rel="noopener noreferrer" class="ext-link">GitHub ↗</a>
+            <span class="world-badge">💎 Backend</span>
+            <a href="https://github.com/ZeynepUyan/exercise-16-spring-boot" target="_blank" rel="noopener noreferrer" class="ext-link">Open Repo ↗</a>
           </div>
           <h3>Spring Boot REST Service</h3>
           <p>
-            Cleanly structured Java Spring Boot backend project implementing RESTful API patterns, layered service architecture, and maintainable data handling.
+            Structured Java Spring Boot backend project implementing clean RESTful API patterns and layered service architecture.
           </p>
           <div class="tag-row">
             <span>Java</span><span>Spring Boot</span><span>REST API</span>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="backend">
+        <article class="mc-panel project-card reveal" data-category="backend">
           <div class="project-top">
-            <span class="project-badge">Systems</span>
-            <a href="https://github.com/ZeynepUyan/false-sharing-research-project" target="_blank" rel="noopener noreferrer" class="ext-link">GitHub ↗</a>
+            <span class="world-badge">⚙️ Redstone / Systems</span>
+            <a href="https://github.com/ZeynepUyan/false-sharing-research-project" target="_blank" rel="noopener noreferrer" class="ext-link">Open Repo ↗</a>
           </div>
           <h3>False Sharing Research Project</h3>
           <p>
-            Low-level systems performance study examining CPU cache-line contention and false sharing bottlenecks in multi-threaded execution.
+            Low-level performance study analyzing CPU cache-line contention and false sharing bottlenecks in multi-threaded workloads.
           </p>
           <div class="tag-row">
-            <span>Assembly</span><span>CPU Architecture</span><span>Performance</span>
+            <span>Assembly</span><span>CPU Cache</span><span>Performance</span>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- Inventory / Skills -->
     <section class="section container" id="skills">
       <div class="section-header reveal">
-        <span class="section-tag">Toolkit</span>
+        <span class="pixel-tag">INVENTORY &amp; HOTBAR</span>
         <h2>Tech Stack &amp; Skills</h2>
       </div>
 
       <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3>Frontend &amp; Mobile</h3>
-          <div class="skill-chips">
-            <span>JavaScript (ES6+)</span><span>TypeScript</span><span>React</span><span>React Native</span>
-            <span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span>
+        <div class="mc-panel skill-group reveal">
+          <h3>🌸 Frontend &amp; Mobile</h3>
+          <div class="inventory-slots">
+            <span class="inv-slot">JavaScript (ES6+)</span>
+            <span class="inv-slot">TypeScript</span>
+            <span class="inv-slot">React</span>
+            <span class="inv-slot">React Native</span>
+            <span class="inv-slot">HTML5</span>
+            <span class="inv-slot">CSS3</span>
+            <span class="inv-slot">Tailwind CSS</span>
+            <span class="inv-slot">Bootstrap</span>
           </div>
         </div>
-        <div class="skill-group reveal">
-          <h3>Backend &amp; Databases</h3>
-          <div class="skill-chips">
-            <span>Node.js</span><span>Express</span><span>Java</span><span>Python</span>
-            <span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span>
+
+        <div class="mc-panel skill-group reveal">
+          <h3>💎 Backend &amp; Databases</h3>
+          <div class="inventory-slots">
+            <span class="inv-slot">Node.js</span>
+            <span class="inv-slot">Express</span>
+            <span class="inv-slot">Java</span>
+            <span class="inv-slot">Python</span>
+            <span class="inv-slot">MongoDB</span>
+            <span class="inv-slot">MySQL</span>
+            <span class="inv-slot">PostgreSQL</span>
           </div>
         </div>
-        <div class="skill-group reveal">
-          <h3>Cloud, Data &amp; Engineering</h3>
-          <div class="skill-chips">
-            <span>Big Data Management</span><span>Cloud Technologies</span><span>Git &amp; GitHub</span>
-            <span>Computer Networks</span><span>Operating Systems</span><span>Agile &amp; CI</span>
+
+        <div class="mc-panel skill-group reveal">
+          <h3>☁️ Cloud, Data &amp; Tools</h3>
+          <div class="inventory-slots">
+            <span class="inv-slot">Big Data</span>
+            <span class="inv-slot">Cloud Tech</span>
+            <span class="inv-slot">Git &amp; GitHub</span>
+            <span class="inv-slot">Networks</span>
+            <span class="inv-slot">OS</span>
+            <span class="inv-slot">Agile &amp; CI</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- Contact / Whisper -->
     <section class="section container" id="contact">
-      <div class="contact-card reveal">
-        <span class="section-tag">Get in Touch</span>
-        <h2>Let's Build Something Great Together</h2>
+      <div class="mc-panel contact-card reveal">
+        <span class="pixel-tag">SEND A WHISPER</span>
+        <h2>Let's Craft Something Cute &amp; Awesome!</h2>
         <p>
-          Looking for a Full Stack / Mobile Developer, workshop speaker, or hackathon teammate? Drop me a message anytime.
+          Looking for a Full Stack / Mobile Developer, workshop host, or hackathon teammate? Drop a message in my chat anytime 🌸
         </p>
         <div class="contact-actions">
-          <a href="mailto:zeynep19uyan@gmail.com" class="btn btn-primary">Send Email</a>
-          <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy zeynep19uyan@gmail.com</button>
+          <a href="mailto:zeynep19uyan@gmail.com" class="mc-btn mc-btn-pink">Send Email ✉</a>
+          <button type="button" class="mc-btn mc-btn-cream" id="copyEmailBtn">Copy zeynep19uyan@gmail.com</button>
         </div>
         <div class="contact-links">
           <a href="https://linkedin.com/in/zeynepuyan" target="_blank" rel="noopener noreferrer">linkedin.com/in/zeynepuyan ↗</a>
-          <span>·</span>
+          <span>🌸</span>
           <a href="https://github.com/ZeynepUyan" target="_blank" rel="noopener noreferrer">github.com/ZeynepUyan ↗</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer container">
-    <p>© 2026 Zeynep Uyan · Crafted in Warsaw, Poland</p>
+  <!-- Pixel Cherry Grass Footer -->
+  <div class="cherry-grass-bar" aria-hidden="true"></div>
+  <footer class="footer">
+    <p>© 2026 Zeynep Uyan · Crafted with 🌸 in the Cherry Grove Biome (Warsaw, Poland)</p>
   </footer>
 
   <script src="script.js"></script>
